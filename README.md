@@ -14,7 +14,7 @@ I'm a seasoned technical expert with over two decades of experience in software 
 **25 Years in IT | Expert Technical Leadership**
 
 - **15 Years Full-Stack Development** - Java ecosystem specialist with deep expertise in enterprise applications
-- **10 Years Platform Architecture** - Jalios JPlpatform expert, focusing on enterprise content management and DevOps practices
+- **10 Years Platform Architecture** - Jalios JPlatform expert, focusing on enterprise content management and DevOps practices
 - **Published Author** - Wrote technical book on Struts framework: [*Développement Java sous STRUTS*](https://www.amazon.fr/D%C3%A9veloppement-Java-sous-STRUTS-Version/dp/2746031051)
 
 ---
