@@ -57,16 +57,20 @@ I'm a seasoned technical expert with over two decades of experience in software 
 ### **Currently Learning: Web3 & Blockchain**
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Viem](https://img.shields.io/badge/Viem-000000?style=flat&logo=ethereum&logoColor=white)
 ![Wagmi](https://img.shields.io/badge/Wagmi-1C1B1B?style=flat&logo=ethereum&logoColor=white)
 ![RainbowKit](https://img.shields.io/badge/RainbowKit-FF6B6B?style=flat&logo=rainbow&logoColor=white)
 
 - Blockchain fundamentals & consensus mechanisms
 - Smart contract development (Solidity)
-- Decentralized applications (dApps) with React
+- Decentralized applications (dApps) with React & Next.js
 - Modern Web3 stack: Viem, Wagmi, RainbowKit
+- Smart contract testing, security auditing & gas optimization
 - DeFi protocols and Layer 1/2 solutions
 - TypeScript-first Web3 development
+- Docker-based development environments (Hardhat, Node.js)
 
 ---
 
@@ -93,10 +97,30 @@ I'm a seasoned technical expert with over two decades of experience in software 
 - **Author**: [*Développement Java sous STRUTS*](https://www.amazon.fr/D%C3%A%C3%A9veloppement-Java-sous-STRUTS-Version/dp/2746031051) - Technical book on Java Struts framework development
 
 ### Web3 Learning Projects
-- Exploring blockchain architecture and consensus mechanisms
-- Building smart contracts with Solidity
-- Developing decentralized applications
-- *More projects coming as I progress in my Web3 journey!*
+
+**🚀 GitOnBoard** (In Active Development)
+- Blockchain-based job platform for IT freelancers
+- Smart contract development with comprehensive testing
+- Security auditing and gas optimization
+- Frontend: React (in development)
+- Full DevOps pipeline with GitHub integration
+
+**✅ TodoList dApp** (Completed)
+- Full-stack decentralized application
+- Solidity smart contract with complete test suite
+- Hardhat development environment with test data injection
+- Dockerized Hardhat + Node.js setup with automated deployment
+- Next.js frontend application
+- Production-ready deployment pipeline
+
+**🔮 Luthia** (Upcoming)
+- Innovative project combining NFC technology and NFTs
+- Smart contract development
+- Next.js frontend
+- Collaborative development platform on GitHub
+- Production-grade architecture
+
+*These projects demonstrate a production-focused approach: testing, security, optimization, and deployability.*
 
 ---
 
@@ -110,13 +134,14 @@ I'm a seasoned technical expert with over two decades of experience in software 
 
 ```text
 Backend:        Java, Spring, Hibernate, .NET, C#, Jalios JPlatform
-Frontend:       HTML, CSS, JavaScript, Typescript
-DevOps:         Docker, Ansible, Jenkins, GitLab CI, Nexus
+Frontend:       HTML, CSS, JavaScript, React, Next.js
+DevOps:         Docker, Ansible, Jenkins, GitLab CI, Nexus, Hardhat
 Servers:        Apache Tomcat, Apache HTTP Server
 Systems:        Linux, Windows Server
 Scripting:      Bash, Shell
 Auth:           SAML, OpenID Connect
-Blockchain:     Solidity, Ethereum, Viem, Wagmi, RainbowKit, Etherjs
+Blockchain:     Solidity, Ethereum, Viem, Wagmi, RainbowKit
+Web3 Focus:     Smart Contract Testing, Security Auditing, Gas Optimization
 ```
 
 ---
