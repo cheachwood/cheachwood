@@ -14,7 +14,7 @@ I'm a seasoned technical expert with over two decades of experience in software 
 **25 Years in IT | Expert Technical Leadership**
 
 - **15 Years Full-Stack Development** - Java ecosystem specialist with deep expertise in enterprise applications
-- **10 Years Platform Architecture** - Jalios JPlatform expert, focusing on enterprise content management and DevOps practices
+- **10 Years Platform Architecture** - Jalios JPlpatform expert, focusing on enterprise content management and DevOps practices
 - **Published Author** - Wrote technical book on Struts framework: [*Développement Java sous STRUTS*](https://www.amazon.fr/D%C3%A9veloppement-Java-sous-STRUTS-Version/dp/2746031051)
 
 ---
@@ -57,13 +57,16 @@ I'm a seasoned technical expert with over two decades of experience in software 
 ### **Currently Learning: Web3 & Blockchain**
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat&logo=web3.js&logoColor=white)
+![Viem](https://img.shields.io/badge/Viem-000000?style=flat&logo=ethereum&logoColor=white)
+![Wagmi](https://img.shields.io/badge/Wagmi-1C1B1B?style=flat&logo=ethereum&logoColor=white)
+![RainbowKit](https://img.shields.io/badge/RainbowKit-FF6B6B?style=flat&logo=rainbow&logoColor=white)
 
 - Blockchain fundamentals & consensus mechanisms
 - Smart contract development (Solidity)
-- Decentralized applications (dApps)
+- Decentralized applications (dApps) with React
+- Modern Web3 stack: Viem, Wagmi, RainbowKit
 - DeFi protocols and Layer 1/2 solutions
-- Web3 development tools and frameworks
+- TypeScript-first Web3 development
 
 ---
 
@@ -107,13 +110,13 @@ I'm a seasoned technical expert with over two decades of experience in software 
 
 ```text
 Backend:        Java, Spring, Hibernate, .NET, C#, Jalios JPlatform
-Frontend:       HTML, CSS, JavaScript
+Frontend:       HTML, CSS, JavaScript, Typescript
 DevOps:         Docker, Ansible, Jenkins, GitLab CI, Nexus
 Servers:        Apache Tomcat, Apache HTTP Server
 Systems:        Linux, Windows Server
 Scripting:      Bash, Shell
 Auth:           SAML, OpenID Connect
-Blockchain:     Solidity, Ethereum, Web3.js, Smart Contracts
+Blockchain:     Solidity, Ethereum, Viem, Wagmi, RainbowKit, Etherjs
 ```
 
 ---
@@ -141,4 +144,4 @@ Whether it's enterprise Java applications, CI/CD pipelines, or smart contracts o
 
 ---
 
-⭐️ From [jcfelicite](https://github.com/YOUR_GITHUB_USERNAME) - *Bridging 25 years of IT expertise with the future of Web3*
+⭐️ From [cheachwood](https://github.com/cheachwood) - *Bridging 25 years of IT expertise with the future of Web3*
