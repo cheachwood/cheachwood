@@ -121,8 +121,7 @@ Blockchain:     Solidity, Ethereum, Web3.js, Smart Contracts
 ## 📫 Get in Touch
 
 - 📧 **Professional Email**: [jcfelicite.dev@gmail.com](mailto:jcfelicite.dev@gmail.com)
-- 💼 **LinkedIn**: [Connect with me](https://linkedin.com/in/YOUR_PROFILE) *(update with your LinkedIn)*
-- 🐦 **Twitter**: [@YOUR_HANDLE](https://twitter.com/YOUR_HANDLE) *(optional)*
+- 💼 **LinkedIn**: [Connect with me](https://www.linkedin.com/in/jean-charles-felicite-339673347/)
 
 ---
 
