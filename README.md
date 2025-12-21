@@ -1,33 +1,145 @@
-# 🧑‍💻 Hello, I'm Jean-Charles FELICITE
+# 👋 Hello, I'm Jean-Charles FELICITE
+
+**Senior Technical Expert & IT Professional | 25+ Years in Technology**  
+**Currently Exploring: Web3 & Blockchain Development**
 
 ---
 
-### Passionate Web3 Trainee & Future Blockchain Developer
+## 🚀 About Me
 
-👋 Hi there! I'm an enthusiastic professional currently diving deep into the world of **Web3** and **Blockchain technology**.
+I'm a seasoned technical expert with over two decades of experience in software development, infrastructure management, and enterprise solutions. After 25 years building robust systems and leading technical implementations, I'm now channeling my expertise into the exciting world of Web3 and blockchain technology.
 
-The field is genuinely fascinating, and I'm particularly excited by the potential of **decentralization**, **smart contracts**, and the innovative solutions the blockchain offers.
+### 💼 Professional Journey
 
-### 🔭 My Focus & Goals
+**25 Years in IT | Expert Technical Leadership**
 
-| Icon | Area | Description |
-| :--- | :--- | :--- |
-| **👀** | **Current Interest** | **Web3 / Blockchain Technology.** I find the architecture, security models, and potential for disruption truly compelling. |
-| **🌱** | **Learning Journey** | I am actively expanding my knowledge base, focusing on the core concepts of the **blockchain**, **decentralized finance (DeFi)**, and practical development with **smart contracts**. |
-| **🎯** | **My Ambition** | My ultimate goal is to specialize in this transformative field, become a recognized **blockchain expert**, and contribute actively to projects in this exciting, evolving domain. |
-| **💞️** | **Collaboration** | I am highly motivated to **collaborate on Web3 projects**, share knowledge, and connect with other developers and professionals in the ecosystem. |
-
-### 🛠️ Key Concepts I'm Exploring
-
-* **Blockchain Fundamentals** (Architecture, consensus mechanisms)
-* **Smart Contract Development** (Solidity, testing frameworks)
-* **Decentralized Applications (dApps)**
-* **Layer 1 & Layer 2 Solutions**
-
-### 📫 Get in Touch
-
-You can reach me directly via email at: **[cheachwood@gmail.com](mailto:cheachwood@gmail.com)**
+- **15 Years Full-Stack Development** - Java ecosystem specialist with deep expertise in enterprise applications
+- **10 Years Platform Architecture** - Jalios JPlpatform expert, focusing on enterprise content management and DevOps practices
+- **Published Author** - Wrote technical book on Struts framework: [*Développement Java sous STRUTS*](https://www.amazon.fr/D%C3%A9veloppement-Java-sous-STRUTS-Version/dp/2746031051)
 
 ---
 
-### [🔗 Mes Gists Étoilés (Starred Gists)](https://gist.github.com/cheachwood/starred)
+## 🛠️ Technical Expertise
+
+### **Backend Development**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+
+- Java Enterprise (15+ years): Spring, Hibernate, JSF, Struts
+- .NET Framework & C#
+- Jalios JPlatform (10+ years as technical expert)
+
+### **Frontend Technologies**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+- HTML, CSS, JavaScript
+- Modern web standards and responsive design
+
+### **DevOps & Infrastructure**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
+
+- **System Administration**: Linux, Windows Server
+- **Automation**: Ansible playbooks, Shell scripting
+- **Web Servers**: Apache Tomcat, Apache HTTP Server
+- **Containerization**: Docker, container orchestration
+- **CI/CD Pipelines**: GitLab CI, Jenkins (Jenkinsfile), Nexus
+- **Authentication**: SAML & OpenID SSO implementation
+
+### **Currently Learning: Web3 & Blockchain**
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat&logo=web3.js&logoColor=white)
+
+- Blockchain fundamentals & consensus mechanisms
+- Smart contract development (Solidity)
+- Decentralized applications (dApps)
+- DeFi protocols and Layer 1/2 solutions
+- Web3 development tools and frameworks
+
+---
+
+## 🔭 Current Focus & Goals
+
+| Area | Description |
+|------|-------------|
+| 👀 **Current Interest** | Web3 & Blockchain Technology - Exploring decentralization, smart contracts, and innovative blockchain solutions |
+| 🌱 **Learning Journey** | Actively expanding knowledge in blockchain architecture, DeFi, and smart contract development |
+| 🎯 **My Ambition** | To become a recognized blockchain expert and contribute to transformative Web3 projects |
+| 💞️ **Collaboration** | Open to collaborating on Web3 projects and connecting with blockchain developers and professionals |
+
+---
+
+## 📚 Key Projects & Contributions
+
+### Enterprise & Platform Development
+- **Jalios JPlatform Implementations** - 10 years of enterprise CMS deployments and customizations
+- **DevOps Infrastructure** - Built complete CI/CD pipelines with GitLab, Jenkins, and Nexus
+- **SSO Solutions** - Implemented SAML and OpenID authentication systems
+- **Automation & Deployment** - Created Ansible playbooks for environment provisioning
+
+### Published Work
+- **Author**: [*Développement Java sous STRUTS*](https://www.amazon.fr/D%C3%A%C3%A9veloppement-Java-sous-STRUTS-Version/dp/2746031051) - Technical book on Java Struts framework development
+
+### Web3 Learning Projects
+- Exploring blockchain architecture and consensus mechanisms
+- Building smart contracts with Solidity
+- Developing decentralized applications
+- *More projects coming as I progress in my Web3 journey!*
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
+
+---
+
+## 🌐 Technologies & Tools
+
+```text
+Backend:        Java, Spring, Hibernate, .NET, C#, Jalios JPlatform
+Frontend:       HTML, CSS, JavaScript
+DevOps:         Docker, Ansible, Jenkins, GitLab CI, Nexus
+Servers:        Apache Tomcat, Apache HTTP Server
+Systems:        Linux, Windows Server
+Scripting:      Bash, Shell
+Auth:           SAML, OpenID Connect
+Blockchain:     Solidity, Ethereum, Web3.js, Smart Contracts
+```
+
+---
+
+## 📫 Get in Touch
+
+- 📧 **Professional Email**: [jcfelicite.dev@gmail.com](mailto:jcfelicite.dev@gmail.com)
+- 💼 **LinkedIn**: [Connect with me](https://linkedin.com/in/YOUR_PROFILE) *(update with your LinkedIn)*
+- 🐦 **Twitter**: [@YOUR_HANDLE](https://twitter.com/YOUR_HANDLE) *(optional)*
+
+---
+
+## 💡 What Drives Me
+
+With 25 years of building enterprise systems, I've witnessed firsthand how technology transforms businesses. Now, I'm excited to be part of the Web3 revolution—a paradigm shift that promises to decentralize power, enhance security, and create new possibilities for innovation.
+
+My extensive background in enterprise development, infrastructure automation, and system architecture gives me a unique perspective as I transition into blockchain development. I bring proven problem-solving skills, deep technical knowledge, and a passion for learning to every project I undertake.
+
+---
+
+## 🎯 Always Learning, Always Building
+
+> *"The beautiful thing about learning is that no one can take it away from you."* - B.B. King
+
+Whether it's enterprise Java applications, CI/CD pipelines, or smart contracts on the blockchain, I approach every technology with curiosity and determination. Let's build the decentralized future together!
+
+---
+
+⭐️ From [jcfelicite](https://github.com/YOUR_GITHUB_USERNAME) - *Bridging 25 years of IT expertise with the future of Web3*
