@@ -113,7 +113,7 @@ I'm a seasoned technical expert with over two decades of experience in software 
 - Next.js frontend application
 - Production-ready deployment pipeline
 
-**🔮 Luthia** (Upcoming)
+**🔮 MinstrumeNFT** (Upcoming)
 - Innovative project combining NFC technology and NFTs
 - Smart contract development
 - Next.js frontend
